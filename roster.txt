@@ -121,7 +121,7 @@ _PotAt0_
 AmenotephLX
 BerserkerValdyr
 bweaves
-Capt TeK
+Capt_TeK
 Dark Markhor
 DarkCrim
 Delta 666
@@ -167,7 +167,7 @@ Arachne  Tech
 AzazelVr
 Bam_Rose
 Can1balQueen
-Capt TeK
+Capt_TeK
 Cross
 crunchy ⋆˚࿔
 Donovun
